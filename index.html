@@ -27,11 +27,11 @@
                     },
                     colors: {
                         'brand-bg': '#FAF9F7', // Blanco cálido/perla
-                        'brand-primary': '#8A7366', // Taupe cálido
-                        'brand-secondary': '#D4C4B7', // Arena suave
-                        'brand-accent': '#C1A5A9', // Rosa empolvado
-                        'brand-text': '#4A4A4A', // Carbón suave
-                        'brand-dark': '#332D2A', // Marrón oscuro
+                        'brand-primary': '#AD502D', // Color de diseño principal
+                        'brand-secondary': '#E2E5DB', // Tono suave derivado del verde para contrastes
+                        'brand-accent': '#AD502D', // Color de diseño para acentos
+                        'brand-text': '#51603C', // Color de texto principal
+                        'brand-dark': '#51603C', // Color para títulos y footer (mismo verde)
                     }
                 }
             }
@@ -42,17 +42,18 @@
         /* Estilos personalizados adicionales */
         body {
             background-color: #FAF9F7;
-            color: #4A4A4A;
+            color: #51603C;
         }
         
         .glass-nav {
-            background: rgba(250, 249, 247, 0.9);
+            background: rgba(250, 249, 247, 0.95);
             backdrop-filter: blur(10px);
-            border-bottom: 1px solid rgba(138, 115, 102, 0.1);
+            border-bottom: 1px solid rgba(173, 80, 45, 0.15); /* Borde con el color de diseño */
         }
 
         .hero-gradient {
-            background: linear-gradient(to right, rgba(51, 45, 42, 0.7), rgba(51, 45, 42, 0.3));
+            /* Gradiente usando el color de texto para oscurecer la imagen */
+            background: linear-gradient(to right, rgba(81, 96, 60, 0.85), rgba(81, 96, 60, 0.4));
         }
 
         .card-hover {
@@ -60,7 +61,7 @@
         }
         .card-hover:hover {
             transform: translateY(-5px);
-            box-shadow: 0 10px 30px -10px rgba(138, 115, 102, 0.2);
+            box-shadow: 0 10px 30px -10px rgba(173, 80, 45, 0.25); /* Sombra con el color de diseño */
         }
 
         /* Ocultar barra de desplazamiento manteniendo funcionalidad */
@@ -71,11 +72,11 @@
             background: #FAF9F7;
         }
         ::-webkit-scrollbar-thumb {
-            background: #D4C4B7;
+            background: #E2E5DB;
             border-radius: 4px;
         }
         ::-webkit-scrollbar-thumb:hover {
-            background: #8A7366;
+            background: #AD502D;
         }
     </style>
 </head>
@@ -100,7 +101,7 @@
                     <a href="#incluye" class="text-sm font-medium hover:text-brand-accent transition-colors">¿Qué incluye?</a>
                     <a href="#instructora" class="text-sm font-medium hover:text-brand-accent transition-colors">Instructora</a>
                     <a href="#testimonios" class="text-sm font-medium hover:text-brand-accent transition-colors">Testimonios</a>
-                    <a href="#reserva" class="px-5 py-2.5 bg-brand-primary text-white text-sm font-medium rounded-full hover:bg-brand-dark transition-colors shadow-md">
+                    <a href="#reserva" class="px-5 py-2.5 bg-brand-primary text-white text-sm font-medium rounded-full hover:bg-opacity-90 transition-colors shadow-md">
                         Reservar Lugar
                     </a>
                 </div>
@@ -115,13 +116,13 @@
         </div>
 
         <!-- Menú Móvil Desplegable -->
-        <div id="mobile-menu" class="hidden md:hidden bg-brand-bg border-t border-brand-secondary/30 absolute w-full">
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-bg border-t border-brand-secondary absolute w-full">
             <div class="px-4 pt-2 pb-6 space-y-1 shadow-lg">
-                <a href="#el-retiro" class="block px-3 py-3 text-base font-medium hover:bg-brand-secondary/20 rounded-md">El Retiro</a>
-                <a href="#experiencia" class="block px-3 py-3 text-base font-medium hover:bg-brand-secondary/20 rounded-md">La Experiencia</a>
-                <a href="#incluye" class="block px-3 py-3 text-base font-medium hover:bg-brand-secondary/20 rounded-md">¿Qué incluye?</a>
-                <a href="#instructora" class="block px-3 py-3 text-base font-medium hover:bg-brand-secondary/20 rounded-md">Instructora</a>
-                <a href="#testimonios" class="block px-3 py-3 text-base font-medium hover:bg-brand-secondary/20 rounded-md">Testimonios</a>
+                <a href="#el-retiro" class="block px-3 py-3 text-base font-medium hover:bg-brand-secondary/50 rounded-md">El Retiro</a>
+                <a href="#experiencia" class="block px-3 py-3 text-base font-medium hover:bg-brand-secondary/50 rounded-md">La Experiencia</a>
+                <a href="#incluye" class="block px-3 py-3 text-base font-medium hover:bg-brand-secondary/50 rounded-md">¿Qué incluye?</a>
+                <a href="#instructora" class="block px-3 py-3 text-base font-medium hover:bg-brand-secondary/50 rounded-md">Instructora</a>
+                <a href="#testimonios" class="block px-3 py-3 text-base font-medium hover:bg-brand-secondary/50 rounded-md">Testimonios</a>
                 <a href="#reserva" class="block px-3 py-3 text-base font-medium text-brand-primary font-semibold">Reservar Lugar</a>
             </div>
         </div>
@@ -137,15 +138,15 @@
 
         <!-- Contenido Hero -->
         <div class="relative z-10 text-center px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto mt-16">
-            <span class="block text-brand-secondary font-medium tracking-widest uppercase text-sm mb-4">Un viaje hacia tu interior</span>
+            <span class="block text-[#E2E5DB] font-medium tracking-widest uppercase text-sm mb-4">Un viaje hacia tu interior</span>
             <h1 class="text-4xl md:text-6xl lg:text-7xl font-serif text-white leading-tight mb-6 drop-shadow-lg">
-                Ámate y <br/><span class="text-brand-accent italic">Sana tu Vida</span>
+                Ámate y <br/><span class="text-brand-primary italic drop-shadow-md">Sana tu Vida</span>
             </h1>
-            <p class="mt-4 text-lg md:text-xl text-gray-200 font-light max-w-2xl mx-auto mb-10">
+            <p class="mt-4 text-lg md:text-xl text-gray-100 font-light max-w-2xl mx-auto mb-10">
                 Un taller y retiro poderoso de dos días basado en la filosofía de Louise L. Hay. Desarrolla consciencia, suelta viejas emociones y ámate plenamente.
             </p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                <a href="#reserva" class="px-8 py-4 bg-brand-accent text-white rounded-full font-medium hover:bg-opacity-90 transition-all shadow-lg hover:shadow-xl w-full sm:w-auto">
+                <a href="#reserva" class="px-8 py-4 bg-brand-primary text-white rounded-full font-medium hover:bg-opacity-90 transition-all shadow-lg hover:shadow-xl w-full sm:w-auto">
                     Asegura tu espacio
                 </a>
                 <a href="#el-retiro" class="px-8 py-4 bg-white/10 backdrop-blur-sm text-white border border-white/30 rounded-full font-medium hover:bg-white/20 transition-all w-full sm:w-auto flex items-center justify-center gap-2">
@@ -158,15 +159,15 @@
     <!-- SECCIÓN: PRESENTACIÓN DEL CURSO -->
     <section id="el-retiro" class="py-24 bg-brand-bg relative overflow-hidden">
         <!-- Elemento decorativo -->
-        <div class="absolute top-0 right-0 -mt-20 -mr-20 w-64 h-64 bg-brand-secondary rounded-full opacity-20 blur-3xl"></div>
+        <div class="absolute top-0 right-0 -mt-20 -mr-20 w-64 h-64 bg-brand-secondary rounded-full opacity-60 blur-3xl"></div>
         
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
-            <i data-lucide="leaf" class="w-10 h-10 text-brand-accent mx-auto mb-6"></i>
+            <i data-lucide="leaf" class="w-10 h-10 text-brand-primary mx-auto mb-6"></i>
             <h2 class="text-3xl md:text-4xl font-serif text-brand-dark mb-8">El poder de volver a ti</h2>
             <p class="text-lg leading-relaxed text-brand-text mb-6">
                 <strong>ÁMATE Y SANA TU VIDA</strong> es un taller muy poderoso de dos días basado en la filosofía de Louise L. Hay. Este retiro otorga a las participantes puntos básicos en esta filosofía para desarrollar consciencia de las creencias negativas, soltar viejas emociones, amarse a sí mismo plenamente y practicar técnicas para cambiar tu vida.
             </p>
-            <div class="inline-flex items-center gap-3 bg-white px-6 py-3 rounded-full shadow-sm border border-brand-secondary/30 mt-4">
+            <div class="inline-flex items-center gap-3 bg-white px-6 py-3 rounded-full shadow-sm border border-brand-secondary mt-4">
                 <i data-lucide="calendar" class="w-5 h-5 text-brand-primary"></i>
                 <span class="font-medium text-brand-dark">Duración: 2 días (Ingreso el viernes, conclusión el sábado por la tarde).</span>
             </div>
@@ -177,14 +178,14 @@
     <section id="experiencia" class="py-24 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="text-brand-accent font-medium tracking-wider text-sm uppercase">Tu Transformación</span>
+                <span class="text-brand-primary font-medium tracking-wider text-sm uppercase">Tu Transformación</span>
                 <h2 class="text-3xl md:text-4xl font-serif text-brand-dark mt-2 mb-4">Lo que vas a vivir</h2>
                 <p class="text-brand-text">Un espacio seguro, amoroso y privado para que puedas detenerte… y escucharte de verdad.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Card 1 -->
-                <div class="bg-brand-bg p-8 rounded-2xl card-hover border border-brand-secondary/20">
+                <div class="bg-brand-bg p-8 rounded-2xl card-hover border border-brand-secondary">
                     <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-brand-primary shadow-sm mb-6">
                         <i data-lucide="eye" class="w-6 h-6"></i>
                     </div>
@@ -193,7 +194,7 @@
                 </div>
 
                 <!-- Card 2 -->
-                <div class="bg-brand-bg p-8 rounded-2xl card-hover border border-brand-secondary/20">
+                <div class="bg-brand-bg p-8 rounded-2xl card-hover border border-brand-secondary">
                     <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-brand-primary shadow-sm mb-6">
                         <i data-lucide="activity" class="w-6 h-6"></i>
                     </div>
@@ -202,7 +203,7 @@
                 </div>
 
                 <!-- Card 3 -->
-                <div class="bg-brand-bg p-8 rounded-2xl card-hover border border-brand-secondary/20">
+                <div class="bg-brand-bg p-8 rounded-2xl card-hover border border-brand-secondary">
                     <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-brand-primary shadow-sm mb-6">
                         <i data-lucide="wind" class="w-6 h-6"></i>
                     </div>
@@ -211,7 +212,7 @@
                 </div>
 
                 <!-- Card 4 -->
-                <div class="bg-brand-bg p-8 rounded-2xl card-hover border border-brand-secondary/20">
+                <div class="bg-brand-bg p-8 rounded-2xl card-hover border border-brand-secondary">
                     <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-brand-primary shadow-sm mb-6">
                         <i data-lucide="heart-handshake" class="w-6 h-6"></i>
                     </div>
@@ -220,7 +221,7 @@
                 </div>
 
                 <!-- Card 5 -->
-                <div class="bg-brand-bg p-8 rounded-2xl card-hover border border-brand-secondary/20">
+                <div class="bg-brand-bg p-8 rounded-2xl card-hover border border-brand-secondary">
                     <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-brand-primary shadow-sm mb-6">
                         <i data-lucide="sparkles" class="w-6 h-6"></i>
                     </div>
@@ -229,7 +230,7 @@
                 </div>
 
                 <!-- Card 6 -->
-                <div class="bg-brand-bg p-8 rounded-2xl card-hover border border-brand-secondary/20">
+                <div class="bg-brand-bg p-8 rounded-2xl card-hover border border-brand-secondary">
                     <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-brand-primary shadow-sm mb-6">
                         <i data-lucide="users" class="w-6 h-6"></i>
                     </div>
@@ -241,12 +242,12 @@
     </section>
 
     <!-- SECCIÓN: QUÉ INCLUYE -->
-    <section id="incluye" class="py-24 bg-[#E8E0D5] relative">
+    <section id="incluye" class="py-24 bg-brand-secondary relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col lg:flex-row items-center gap-16">
                 <!-- Imagen -->
                 <div class="w-full lg:w-1/2">
-                    <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-white/40">
                         <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&q=80&w=1000" alt="Detalles del retiro" class="w-full h-auto object-cover transform hover:scale-105 transition-transform duration-700">
                         <div class="absolute inset-0 bg-brand-primary/10"></div>
                     </div>
@@ -258,7 +259,7 @@
                     
                     <div class="space-y-6">
                         <div class="flex items-start gap-4">
-                            <div class="w-10 h-10 rounded-full bg-white flex-shrink-0 flex items-center justify-center text-brand-accent shadow-sm">
+                            <div class="w-10 h-10 rounded-full bg-white flex-shrink-0 flex items-center justify-center text-brand-primary shadow-sm">
                                 <i data-lucide="home" class="w-5 h-5"></i>
                             </div>
                             <div>
@@ -268,7 +269,7 @@
                         </div>
 
                         <div class="flex items-start gap-4">
-                            <div class="w-10 h-10 rounded-full bg-white flex-shrink-0 flex items-center justify-center text-brand-accent shadow-sm">
+                            <div class="w-10 h-10 rounded-full bg-white flex-shrink-0 flex items-center justify-center text-brand-primary shadow-sm">
                                 <i data-lucide="book-open" class="w-5 h-5"></i>
                             </div>
                             <div>
@@ -278,7 +279,7 @@
                         </div>
 
                         <div class="flex items-start gap-4">
-                            <div class="w-10 h-10 rounded-full bg-white flex-shrink-0 flex items-center justify-center text-brand-accent shadow-sm">
+                            <div class="w-10 h-10 rounded-full bg-white flex-shrink-0 flex items-center justify-center text-brand-primary shadow-sm">
                                 <i data-lucide="utensils" class="w-5 h-5"></i>
                             </div>
                             <div>
@@ -292,7 +293,7 @@
                         </div>
 
                         <div class="flex items-start gap-4">
-                            <div class="w-10 h-10 rounded-full bg-white flex-shrink-0 flex items-center justify-center text-brand-accent shadow-sm">
+                            <div class="w-10 h-10 rounded-full bg-white flex-shrink-0 flex items-center justify-center text-brand-primary shadow-sm">
                                 <i data-lucide="message-circle" class="w-5 h-5"></i>
                             </div>
                             <div>
@@ -308,7 +309,7 @@
 
     <!-- SECCIÓN: INSTRUCTORA -->
     <section id="instructora" class="py-24 bg-white relative overflow-hidden">
-        <div class="absolute left-0 top-1/2 -translate-y-1/2 -ml-32 w-96 h-96 bg-brand-accent/10 rounded-full blur-3xl"></div>
+        <div class="absolute left-0 top-1/2 -translate-y-1/2 -ml-32 w-96 h-96 bg-brand-primary/5 rounded-full blur-3xl"></div>
         
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="flex flex-col md:flex-row gap-12 items-center">
@@ -316,13 +317,13 @@
                 <div class="w-full md:w-5/12">
                     <div class="relative">
                         <div class="absolute inset-0 bg-brand-secondary rounded-2xl transform translate-x-4 translate-y-4"></div>
-                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=800" alt="Monserrat Miranda" class="relative z-10 w-full rounded-2xl shadow-xl object-cover h-[500px]">
+                        <img src="Monse perfil curso.png" alt="Monserrat Miranda" class="relative z-10 w-full rounded-2xl shadow-xl h-auto">
                     </div>
                 </div>
 
                 <!-- Bio Instructora -->
                 <div class="w-full md:w-7/12">
-                    <span class="text-brand-accent font-medium tracking-wider text-sm uppercase">Conoce a tu guía</span>
+                    <span class="text-brand-primary font-medium tracking-wider text-sm uppercase">Conoce a tu guía</span>
                     <h2 class="text-3xl md:text-4xl font-serif text-brand-dark mt-2 mb-6">Monserrat Miranda</h2>
                     
                     <div class="space-y-4 text-brand-text text-sm md:text-base leading-relaxed">
@@ -338,7 +339,7 @@
                         <p>
                             Mi formación integra Programación Neurolingüística (Master Coach), psicoalegría, disciplina positiva en la familia, paternidad efectiva y encouragement. He impartido conferencias y procesos en distintas partes del país y de forma online internacional.
                         </p>
-                        <blockquote class="border-l-4 border-brand-accent pl-4 italic text-brand-dark my-6 font-serif text-lg">
+                        <blockquote class="border-l-4 border-brand-primary pl-4 italic text-brand-dark my-6 font-serif text-lg">
                             "Más allá de los títulos, mi trabajo es práctico y humano. No se trata de hacerlo perfecto, sino de aprender a elegir distinto, con más consciencia, más amor y más responsabilidad. Desde ahí te acompaño."
                         </blockquote>
                     </div>
@@ -351,7 +352,7 @@
     <section id="testimonios" class="py-24 bg-brand-bg">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
-                <i data-lucide="quote" class="w-10 h-10 text-brand-secondary mx-auto mb-4"></i>
+                <i data-lucide="quote" class="w-10 h-10 text-brand-primary mx-auto mb-4"></i>
                 <h2 class="text-3xl md:text-4xl font-serif text-brand-dark">Palabras del Corazón</h2>
                 <p class="mt-4 text-brand-text">Experiencias de mujeres que han vivido esta transformación.</p>
             </div>
@@ -360,9 +361,9 @@
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 
                 <!-- Testimonio 1 -->
-                <div class="bg-white p-8 rounded-2xl shadow-sm border border-brand-secondary/20 relative">
-                    <i data-lucide="quote" class="absolute top-6 right-6 w-8 h-8 text-brand-secondary/30"></i>
-                    <div class="flex text-brand-accent mb-4">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-brand-secondary relative">
+                    <i data-lucide="quote" class="absolute top-6 right-6 w-8 h-8 text-brand-secondary"></i>
+                    <div class="flex text-brand-primary mb-4">
                         <i data-lucide="star" class="w-4 h-4 fill-current"></i>
                         <i data-lucide="star" class="w-4 h-4 fill-current"></i>
                         <i data-lucide="star" class="w-4 h-4 fill-current"></i>
@@ -374,9 +375,9 @@
                 </div>
 
                 <!-- Testimonio 2 -->
-                <div class="bg-white p-8 rounded-2xl shadow-sm border border-brand-secondary/20 relative">
-                    <i data-lucide="quote" class="absolute top-6 right-6 w-8 h-8 text-brand-secondary/30"></i>
-                    <div class="flex text-brand-accent mb-4">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-brand-secondary relative">
+                    <i data-lucide="quote" class="absolute top-6 right-6 w-8 h-8 text-brand-secondary"></i>
+                    <div class="flex text-brand-primary mb-4">
                         <i data-lucide="star" class="w-4 h-4 fill-current"></i>
                         <i data-lucide="star" class="w-4 h-4 fill-current"></i>
                         <i data-lucide="star" class="w-4 h-4 fill-current"></i>
@@ -388,9 +389,9 @@
                 </div>
 
                 <!-- Testimonio 3 -->
-                <div class="bg-white p-8 rounded-2xl shadow-sm border border-brand-secondary/20 relative">
-                    <i data-lucide="quote" class="absolute top-6 right-6 w-8 h-8 text-brand-secondary/30"></i>
-                    <div class="flex text-brand-accent mb-4">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-brand-secondary relative">
+                    <i data-lucide="quote" class="absolute top-6 right-6 w-8 h-8 text-brand-secondary"></i>
+                    <div class="flex text-brand-primary mb-4">
                         <i data-lucide="star" class="w-4 h-4 fill-current"></i>
                         <i data-lucide="star" class="w-4 h-4 fill-current"></i>
                         <i data-lucide="star" class="w-4 h-4 fill-current"></i>
@@ -402,9 +403,9 @@
                 </div>
 
                 <!-- Testimonio 4 -->
-                <div class="bg-white p-8 rounded-2xl shadow-sm border border-brand-secondary/20 relative lg:col-span-2">
-                    <i data-lucide="quote" class="absolute top-6 right-6 w-8 h-8 text-brand-secondary/30"></i>
-                    <div class="flex text-brand-accent mb-4">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-brand-secondary relative lg:col-span-2">
+                    <i data-lucide="quote" class="absolute top-6 right-6 w-8 h-8 text-brand-secondary"></i>
+                    <div class="flex text-brand-primary mb-4">
                         <i data-lucide="star" class="w-4 h-4 fill-current"></i>
                         <i data-lucide="star" class="w-4 h-4 fill-current"></i>
                         <i data-lucide="star" class="w-4 h-4 fill-current"></i>
@@ -416,9 +417,9 @@
                 </div>
 
                 <!-- Testimonio 5 -->
-                <div class="bg-white p-8 rounded-2xl shadow-sm border border-brand-secondary/20 relative">
-                    <i data-lucide="quote" class="absolute top-6 right-6 w-8 h-8 text-brand-secondary/30"></i>
-                    <div class="flex text-brand-accent mb-4">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-brand-secondary relative">
+                    <i data-lucide="quote" class="absolute top-6 right-6 w-8 h-8 text-brand-secondary"></i>
+                    <div class="flex text-brand-primary mb-4">
                         <i data-lucide="star" class="w-4 h-4 fill-current"></i>
                         <i data-lucide="star" class="w-4 h-4 fill-current"></i>
                         <i data-lucide="star" class="w-4 h-4 fill-current"></i>
@@ -449,31 +450,31 @@
 
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
             <h2 class="text-3xl md:text-5xl font-serif text-white mb-6">Da el primer paso hacia ti misma</h2>
-            <p class="text-brand-secondary text-lg mb-10 max-w-2xl mx-auto">
+            <p class="text-brand-bg text-lg mb-10 max-w-2xl mx-auto opacity-90">
                 Los cupos para este retiro son limitados para mantener un espacio íntimo y seguro. Reserva tu lugar hoy y prepárate para transformar tu vida.
             </p>
-            <button onclick="alert('¡Gracias por tu interés! Aquí se integraría tu pasarela de pago o enlace directo al WhatsApp para inscripciones.')" class="px-8 py-4 bg-white text-brand-primary text-lg font-semibold rounded-full hover:bg-brand-bg transition-all shadow-xl hover:shadow-2xl hover:-translate-y-1 inline-flex items-center gap-2">
-                <i data-lucide="message-circle" class="w-5 h-5"></i>
+            <button onclick="alert('¡Gracias por tu interés! Aquí se integraría tu pasarela de pago o enlace directo al WhatsApp para inscripciones.')" class="px-8 py-4 bg-brand-bg text-brand-dark text-lg font-semibold rounded-full hover:bg-white transition-all shadow-xl hover:shadow-2xl hover:-translate-y-1 inline-flex items-center gap-2">
+                <i data-lucide="message-circle" class="w-5 h-5 text-brand-primary"></i>
                 Inscribirme al Retiro
             </button>
         </div>
     </section>
 
     <!-- FOOTER -->
-    <footer class="bg-brand-dark text-white py-12 border-t border-white/10">
+    <footer class="bg-brand-dark text-white py-12 border-t border-brand-primary/20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row justify-between items-center gap-6">
                 
                 <!-- Logo Footer -->
                 <div class="flex items-center gap-2">
-                    <div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-brand-secondary">
+                    <div class="w-8 h-8 rounded-full bg-brand-primary/20 flex items-center justify-center text-brand-primary">
                         <i data-lucide="flower-2" class="w-5 h-5"></i>
                     </div>
-                    <span class="font-serif text-xl font-semibold tracking-wide text-white">Ámate<span class="text-brand-accent">.</span></span>
+                    <span class="font-serif text-xl font-semibold tracking-wide text-white">Ámate<span class="text-brand-primary">.</span></span>
                 </div>
 
                 <!-- Enlaces rápidos -->
-                <div class="flex flex-wrap justify-center gap-6 text-sm text-gray-400">
+                <div class="flex flex-wrap justify-center gap-6 text-sm text-brand-secondary">
                     <a href="#el-retiro" class="hover:text-white transition-colors">El Retiro</a>
                     <a href="#experiencia" class="hover:text-white transition-colors">La Experiencia</a>
                     <a href="#instructora" class="hover:text-white transition-colors">Instructora</a>
@@ -481,14 +482,14 @@
                 </div>
 
                 <!-- Redes / Contacto -->
-                <div class="flex items-center gap-4 text-gray-400">
+                <div class="flex items-center gap-4 text-brand-secondary">
                     <a href="#" class="hover:text-white transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
                     <a href="#" class="hover:text-white transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
                     <a href="#" class="hover:text-white transition-colors"><i data-lucide="mail" class="w-5 h-5"></i></a>
                 </div>
             </div>
             
-            <div class="mt-8 pt-8 border-t border-white/10 text-center text-xs text-gray-500">
+            <div class="mt-8 pt-8 border-t border-white/10 text-center text-xs text-brand-secondary opacity-70">
                 <p>&copy; 2026 Monserrat Miranda - Ámate y Sana Tu Vida. Todos los derechos reservados.</p>
                 <p class="mt-1">Filosofía oficial de Heal Your Life®</p>
             </div>
