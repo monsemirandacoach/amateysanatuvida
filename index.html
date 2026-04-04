@@ -78,6 +78,15 @@
         ::-webkit-scrollbar-thumb:hover {
             background: #AD502D;
         }
+
+        /* Animación para el botón de descuento */
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 15px rgba(255, 255, 255, 0.3); }
+            50% { box-shadow: 0 0 25px rgba(255, 255, 255, 0.6); }
+        }
+        .btn-glow {
+            animation: pulse-glow 2s infinite;
+        }
     </style>
 </head>
 <body class="font-sans antialiased text-brand-text">
@@ -469,9 +478,9 @@
         </div>
     </section>
 
-    <!-- CALL TO ACTION / RESERVA -->
+    <!-- CALL TO ACTION / RESERVA CON DESCUENTO -->
     <section id="reserva" class="py-24 bg-brand-primary relative overflow-hidden">
-        <!-- Decoración -->
+        <!-- Decoración de fondo -->
         <div class="absolute inset-0 opacity-10">
             <svg class="h-full w-full" xmlns="http://www.w3.org/2000/svg">
                 <defs>
@@ -484,14 +493,47 @@
         </div>
 
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
-            <h2 class="text-3xl md:text-5xl font-serif text-white mb-6">Da el primer paso hacia ti misma</h2>
-            <p class="text-brand-bg text-lg mb-10 max-w-2xl mx-auto opacity-90">
-                Los cupos para este retiro son limitados para mantener un espacio íntimo y seguro. Reserva tu lugar hoy y prepárate para transformar tu vida.
+            
+            <!-- Etiqueta de Oferta -->
+            <div class="inline-flex items-center gap-2 bg-white/20 text-white border border-white/40 backdrop-blur-md px-6 py-2 rounded-full font-semibold tracking-wide mb-8 uppercase text-sm animate-pulse">
+                <i data-lucide="tag" class="w-4 h-4"></i> Oferta por tiempo limitado
+            </div>
+
+            <h2 class="text-4xl md:text-5xl font-serif text-white mb-8 leading-tight">
+                Da el primer paso hacia ti misma <br class="hidden md:block" /> con un <span class="text-[#F5F5DC] drop-shadow-md">25% de descuento</span>
+            </h2>
+            
+            <!-- Tarjeta de Descuento Destacada -->
+            <div class="bg-white/10 backdrop-blur-md border border-white/20 p-8 md:p-10 rounded-3xl mb-10 max-w-2xl mx-auto shadow-2xl relative">
+                
+                <p class="text-white text-lg md:text-xl mb-8 font-medium leading-relaxed">
+                    Por tiempo limitado, puedes acceder a este retiro con un 25% de descuento sobre el precio regular.
+                </p>
+
+                <!-- Puntos de Urgencia -->
+                <div class="bg-brand-dark/30 rounded-2xl p-6 text-left mb-10">
+                    <ul class="text-white space-y-4 font-medium">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="alert-circle" class="w-6 h-6 text-brand-dark flex-shrink-0 mt-0.5"></i> 
+                            <span><strong>Cupo estrictamente limitado.</strong></span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="clock" class="w-6 h-6 text-brand-dark flex-shrink-0 mt-0.5"></i> 
+                            <span><strong>El descuento puede cerrarse en cualquier momento.</strong> Asegura tu lugar antes de que cambie la tarifa.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Botón de WhatsApp -->
+                <a href="https://wa.me/523319809933" target="_blank" rel="noopener noreferrer" class="btn-glow w-full sm:w-auto px-8 py-5 bg-brand-dark text-white text-xl font-bold rounded-full hover:opacity-90 transition-all hover:-translate-y-1 inline-flex items-center justify-center gap-3">
+                    <i data-lucide="message-circle" class="w-7 h-7 text-white"></i>
+                    Quiero mi lugar con descuento
+                </a>
+            </div>
+            
+            <p class="text-brand-secondary text-sm opacity-80 mt-6">
+                Al hacer clic, serás redirigida a una conversación directa de WhatsApp con nuestro equipo.
             </p>
-            <button onclick="alert('¡Gracias por tu interés! Aquí se integraría tu pasarela de pago o enlace directo al WhatsApp para inscripciones.')" class="px-8 py-4 bg-brand-bg text-brand-dark text-lg font-semibold rounded-full hover:bg-white transition-all shadow-xl hover:shadow-2xl hover:-translate-y-1 inline-flex items-center gap-2">
-                <i data-lucide="message-circle" class="w-5 h-5 text-brand-primary"></i>
-                Inscribirme al Retiro
-            </button>
         </div>
     </section>
 
@@ -520,7 +562,6 @@
                 <div class="flex items-center gap-4 text-brand-secondary">
                     <a href="#" class="hover:text-white transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
                     <a href="#" class="hover:text-white transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
-                    <a href="#" class="hover:text-white transition-colors"><i data-lucide="mail" class="w-5 h-5"></i></a>
                 </div>
             </div>
             
@@ -552,5 +593,9 @@
             });
         });
     </script>
+
+    <!-- Script del Chatbot (Botpress) -->
+    <script src="https://cdn.botpress.cloud/webchat/v3.6/inject.js"></script>
+    <script src="https://files.bpcontent.cloud/2026/04/04/04/20260404040208-P2VO6P6I.js" defer></script>
 </body>
 </html>
